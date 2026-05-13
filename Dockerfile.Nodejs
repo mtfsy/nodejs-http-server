@@ -1,0 +1,14 @@
+# Use the official Node.js image (Alpine is a lightweight version)
+FROM node:18-alpine
+
+# Create and set the working directory inside the container
+WORKDIR /app
+
+#Copy the rest of your application code
+COPY ./source .
+
+# Expose the port your app runs on
+EXPOSE 3000
+
+# Start the application
+CMD ["node", "index.js"]
